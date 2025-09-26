@@ -1,0 +1,128 @@
+/* index page styling */
+body
+{
+    background-image: url(../images/elevandos-medya-5roXmTjPA-s-unsplash.jpg);
+    background-size: cover;
+    
+}
+.navigation
+{
+   width: 203px;
+   
+   margin-left: auto;
+}
+.indexbutton
+{
+    background-color: black;
+    color: wheat;
+    cursor: pointer;
+   
+}
+h1
+{
+    width: 470px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    background-color: black;
+    color: wheat;
+    text-align: center;
+    border: 2px solid wheat;
+    border-radius: 8px;
+}
+.indexpara
+{
+    background-color: black;
+    color: wheat;
+    text-align: center;
+    border: 2px solid wheat;
+    border-radius: 8px;
+    padding-top: 10px;
+   padding-bottom: 10px;
+   padding-left: 10px;
+   padding-right: 10px;
+}
+.footer
+{
+    background-color: wheat;
+    color: black;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+   
+    
+}
+/* about page styling */
+.aboutpara
+{
+    background-color: black;
+    color: wheat;
+    text-align: center;
+    border: 3px solid wheat;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   padding-left: 10px;
+   padding-right: 10px;
+   
+    border-radius: 8px;
+
+}
+/* menu styling */
+.menupara
+{
+     background-color: black;
+    color: wheat;
+    text-align: center;
+    border: 3px solid wheat;
+    border-radius: 8px;
+    padding: 10px;
+
+}
+.table{
+    background-color:black;
+    color: wheat;
+    
+}
+td
+{
+    padding: 15px;
+}
+/* contact styling */
+.contactpara
+{
+      background-color: black;
+    color: wheat;
+    text-align: center;
+    border: 3px solid wheat;
+    border-radius: 8px;
+    padding: 10px;
+}
+label
+{
+   background-color: black;
+    color: wheat;
+    padding: 3px;
+    border: 1px solid wheat;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+input
+{
+    background-color: wheat;
+    color:black;
+    padding: 5px;
+    border: 1px solid wheat;
+    border-radius: 5px;
+    cursor: pointer;
+}
+textarea
+{
+     background-color: wheat;
+    color:black;
+    padding: 5px;
+    border: 1px solid wheat;
+    border-radius: 5px;
+}
+/*  */
